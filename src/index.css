@@ -454,3 +454,58 @@ body { overflow-x: hidden; }
   .experience-row:hover { padding-inline: 16px; }
   .experience-marker i { min-height: 68px; }
 }
+
+/* Responsive safety net: preserve the editorial layout without allowing any
+   viewport between phone and desktop sizes to create horizontal overflow. */
+*, *::before, *::after { box-sizing: border-box; }
+img, svg, canvas { max-width: 100%; }
+
+@media (min-width: 821px) and (max-width: 1050px) {
+  .hero-v2 { min-height: auto; }
+  .hero-v2-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(280px, .78fr);
+    gap: 36px;
+    padding: 52px 0 34px;
+  }
+  .hero-v2 h1 { font-size: clamp(4.5rem, 8vw, 6.6rem); }
+  .hero-contact-rail {
+    position: static;
+    grid-column: 1 / -1;
+    grid-row: 2;
+    margin-top: 4px;
+  }
+  .hero-work-board { grid-column: 2; grid-row: 1; }
+  .hero-v2-bottom span:last-child { display: none; }
+  .section-heading { gap: 28px; }
+}
+
+@media (max-width: 480px) {
+  .hero-v2 { padding-top: 100px; padding-bottom: 12px; }
+  .hero-v2-topline { font-size: 8px; letter-spacing: .08em; }
+  .hero-v2-topline span:first-child::before { width: 18px; margin-right: 7px; }
+  .hero-v2-grid { padding-top: 42px; padding-bottom: 142px; }
+  .hero-kicker { align-items: flex-start; font-size: 9px; line-height: 1.5; }
+  .hero-kicker i { flex: none; margin-top: 3px; }
+  .hero-v2 h1 { font-size: clamp(2.8rem, 15vw, 4.5rem); line-height: .92; }
+  .hero-v2-lead { font-size: 1.05rem; }
+  .hero-v2-actions { margin-top: 28px; }
+  .hero-primary, .hero-tertiary { flex: 1 1 100%; justify-content: center; }
+  .hero-work-board { padding: 16px; margin-top: 36px; }
+  .signal-board-head { align-items: flex-start; gap: 10px; font-size: 9px; line-height: 1.4; }
+  .signal-live { text-align: right; }
+  .hero-contact-rail { gap: 6px; }
+  .hero-contact-rail a { min-height: 42px; padding-inline: 9px; font-size: 9px; }
+  .hero-contact-rail .hero-email { overflow-wrap: anywhere; }
+  .section-heading h2 { font-size: clamp(2.15rem, 11vw, 3.25rem); }
+  .stage-info h3 { font-size: 2.15rem; }
+  .stage-meta { align-items: flex-start; flex-direction: column; gap: 8px; }
+  .lens-tabs { gap: 14px; }
+  .skills-index { grid-template-columns: 1fr !important; }
+  .skills-index button { min-height: 52px; }
+  .education-strip { padding-inline: 16px; }
+  .education-strip > strong { margin-left: 0; }
+  .certificate-modal { padding: 12px; }
+  .certificate-paper { padding: 12px; }
+  .contact-v2 .p-6 { padding: 18px; }
+  .contact-v2 .p-6 a { overflow-wrap: anywhere; }
+}
