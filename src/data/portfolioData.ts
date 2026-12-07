@@ -11,7 +11,7 @@ export interface Project {
   technologies: string[];
   githubUrl: string;
   liveUrl?: string;
-  apkDownload?: boolean;
+  apkUrl?: string;
 }
 
 export interface ExperienceItem {
@@ -78,7 +78,7 @@ export const portfolioData = {
     metrics: [
       { label: 'Academic Standing', value: '8.2 CGPA' },
       { label: 'Hackathon Award', value: '1st Prize (₹25k)' },
-      { label: 'Core Projects', value: '3 Production Apps' },
+      { label: 'Core Projects', value: '4 Production Apps' },
       { label: 'Focus Domains', value: 'AI / Full-Stack / AR' },
     ],
   },
@@ -155,7 +155,27 @@ export const portfolioData = {
       award: 'Mobile Spatial Computing Project',
       technologies: ['Unity3D', 'Google ARCore', 'C#', 'Python', 'Android Studio', 'Physics Engine'],
       githubUrl: 'https://github.com/Jagan-2406/My-AR',
-      apkDownload: true,
+      apkUrl: 'https://drive.google.com/drive/folders/1gaArdcPXETYJS9HnuyqUr-W_eh8y7Z4M?usp=sharing',
+    },
+    {
+      id: 'brain-of-sensors',
+      number: '04',
+      title: 'Brain of Sensors (BoS)',
+      tagline: 'AI-powered intelligent surveillance & incident prioritization system',
+      category: 'Computer Vision & Real-Time Analytics',
+      problemSolved:
+        'Replaces passive CCTV monitoring with offline-first real-time object detection, zone-based incident tracking, and automated urgency classification.',
+      architecture: [
+        'YOLOv11 & OpenCV real-time object detection with GPU acceleration',
+        'Rule-based Python engine for High, Medium, and Low urgency classification',
+        'Zone-based incident monitoring with SQLite searchable history',
+        'Flask live dashboard with Chart.js analytics and 7-day PDF reports',
+      ],
+      keyOutcome:
+        'Delivered an offline-first surveillance pipeline combining real-time computer vision, prioritized alerting, and automated seven-day PDF incident reporting.',
+      award: 'Offline-First AI Surveillance System',
+      technologies: ['Python', 'YOLOv11', 'OpenCV', 'Flask', 'SQLite', 'Chart.js', 'JavaScript', 'HTML5/CSS3'],
+      githubUrl: 'https://github.com/Jagan-2406/Brain-Of-Sensor',
     },
   ] as Project[],
 
