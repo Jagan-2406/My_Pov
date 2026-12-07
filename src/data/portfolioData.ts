@@ -31,6 +31,7 @@ export interface AchievementItem {
   year: string;
   highlight: string;
   badge: string;
+  certificateImage?: string;
 }
 
 export interface CertificationItem {
@@ -168,7 +169,7 @@ export const portfolioData = {
         'Architected end-to-end full-stack web applications. Engineered responsive frontends, integrated RESTful APIs with secure JWT authentication, and structured database queries with strict schema validations.',
       skillsLearned: ['Full-Stack Architecture', 'REST APIs', 'Database Modeling', 'App Security'],
       certificate: true,
-      certificateImage: '/IBM Intern - Frontend.png',
+      certificateImage: '/Adroit-FullStack-Intern.jpg',
     },
     {
       role: 'Business Analytics Intern',
@@ -179,7 +180,7 @@ export const portfolioData = {
         'Specialized in enterprise business intelligence using IBM Cognos Analytics. Modeled relational and multidimensional datasets, produced interactive decision dashboards, and performed predictive performance trend forecasting.',
       skillsLearned: ['IBM Cognos Analytics', 'BI Modeling', 'Executive Dashboards', 'Data Storytelling'],
       certificate: true,
-      certificateImage: '/IBM Intern -cognos.png',
+      certificateImage: '/Adroit-Cognos-Intern.jpg',
     },
   ] as ExperienceItem[],
 
@@ -223,6 +224,7 @@ export const portfolioData = {
       year: '2026',
       highlight: 'Awarded ₹25,000 cash grant for the Smart Appointment Scheduling Platform.',
       badge: 'State Winner • ₹25,000 Grant',
+      certificateImage: '/NM IBM - HACK.png',
     },
     {
       title: 'Winner — Data Dive Contest',
@@ -235,11 +237,11 @@ export const portfolioData = {
 
   certifications: [
     {
-      title: 'IBM Naan Mudhalvan Hackathon Winner',
-      issuer: 'IBM / Tamil Nadu Govt',
-      year: '2026',
-      category: 'Hackathon Award',
-      certificateImage: '/NM IBM - HACK.png',
+      title: 'Full Stack Development',
+      issuer: 'Adroit Technologies / IBM Business Partner',
+      year: '2025',
+      category: 'Full-Stack Engineering',
+      certificateImage: '/Full-Stack-Development.jpg',
     },
     {
       title: 'Microsoft Certified: Power BI Data Analyst',

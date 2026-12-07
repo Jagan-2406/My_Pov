@@ -509,3 +509,38 @@ img, svg, canvas { max-width: 100%; }
   .contact-v2 .p-6 { padding: 18px; }
   .contact-v2 .p-6 a { overflow-wrap: anywhere; }
 }
+
+.honor-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.honor-footer .honor-badge {
+  margin-top: 0;
+}
+
+.honor-cert-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--arc-sm) 0 var(--arc-sm) 0;
+  background: transparent;
+  color: var(--text);
+  font: 10px var(--font-mono);
+  letter-spacing: .04em;
+  cursor: pointer;
+  transition: transform .2s ease, border-color .2s ease, background .2s ease, color .2s ease;
+}
+
+.honor-cert-link:hover {
+  border-color: var(--accent);
+  background: var(--surface);
+  color: var(--accent);
+  transform: translateY(-2px);
+}
