@@ -9,7 +9,7 @@ interface CertificatePreviewProps {
   onClose: () => void;
 }
 
-export function CertificatePreview({ isOpen, title, issuer, imageSrc = '/certificate-placeholder.svg', onClose }: CertificatePreviewProps) {
+export function CertificatePreview({ isOpen, title, issuer, imageSrc = '/certificates/certificate-placeholder.svg', onClose }: CertificatePreviewProps) {
   useEffect(() => {
     if (!isOpen) return;
     const handleKey = (event: KeyboardEvent) => { if (event.key === 'Escape') onClose(); };
