@@ -175,34 +175,34 @@ export const portfolioData = {
 
   skillCategories: [
     {
-      category: 'Core Languages',
-      skills: ['Python', 'Java', 'C#', 'JavaScript (ES6+)', 'SQL', 'HTML5/CSS3'],
-      description: 'Foundational programming across system scripting, OOP, and modern web standards.',
+      category: 'Languages',
+      skills: ['Python', 'Java Basics', 'SQL'],
+      description: 'Core programming languages for data science, backend logic, and database querying.',
     },
     {
-      category: 'Frontend & UI Engineering',
-      skills: ['React.js', 'Tailwind CSS', 'TypeScript', 'Responsive Design', 'Vite', 'Lucide Icons'],
-      description: 'Building accessible, fast, and high-contrast editorial web interfaces.',
+      category: 'Full-Stack',
+      skills: ['React.js', 'Node.js', 'Express.js', 'MongoDB'],
+      description: 'End-to-end web application development with modern JavaScript and RESTful APIs.',
     },
     {
-      category: 'Backend & Data Infrastructure',
-      skills: ['Node.js', 'Express.js', 'Flask', 'MongoDB', 'Supabase (PostgreSQL)', 'MySQL', 'SQLite'],
-      description: 'Scalable RESTful microservices, role-based security, and relational data modeling.',
+      category: 'AI / ML & DS',
+      skills: ['Machine Learning', 'Deep Learning', 'Computer Vision', 'NLP', 'Gen AI', 'LLM', 'Agentic AI'],
+      description: 'Intelligent systems spanning predictive modeling, vision pipelines, and autonomous AI agents.',
     },
     {
-      category: 'AI, Computer Vision & Analytics',
-      skills: ['Computer Vision', 'YOLOv11', 'OpenCV', 'Machine Learning', 'scikit-learn', 'Natural Language Processing', 'Data Analysis'],
-      description: 'Real-time object detection, intelligent surveillance, predictive modeling, and data analytics.',
+      category: 'AR / Game Development',
+      skills: ['Unity3D', 'AR Core', 'Android Studio'],
+      description: 'Interactive 3D environments, mobile augmented reality, and spatial simulations.',
     },
     {
-      category: 'Spatial Computing & AR',
-      skills: ['Unity3D', 'Google ARCore', 'Spatial Physics', 'Android Studio', 'C# Scripting'],
-      description: 'Augmented reality mobile simulations, surface tracking, and environmental interactions.',
+      category: 'Databases',
+      skills: ['MongoDB', 'PostgreSQL', 'MySQL', 'SQLite'],
+      description: 'Relational and document-oriented data modeling, indexing, and persistence.',
     },
     {
       category: 'Cloud & Deployment',
-      skills: ['AWS', 'Vercel', 'Render'],
-      description: 'Cloud infrastructure, CI/CD deployment, and scalable web hosting.',
+      skills: ['AWS', 'Vercel', 'Render', 'Supabase'],
+      description: 'Cloud infrastructure, managed backends, CI/CD deployment, and scalable hosting.',
     },
     {
       category: 'Tools',
