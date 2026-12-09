@@ -200,9 +200,14 @@ export const portfolioData = {
       description: 'Augmented reality mobile simulations, surface tracking, and environmental interactions.',
     },
     {
-      category: 'Cloud, DevOps & Tooling',
-      skills: ['Git', 'GitHub', 'VS Code', 'Vercel', 'Render', 'Netlify', 'Power BI'],
-      description: 'CI/CD deployment, version control workflows, and business intelligence suites.',
+      category: 'Cloud & Deployment',
+      skills: ['AWS', 'Vercel', 'Render'],
+      description: 'Cloud infrastructure, CI/CD deployment, and scalable web hosting.',
+    },
+    {
+      category: 'Tools',
+      skills: ['Git', 'GitHub', 'Claude', 'Notion'],
+      description: 'Version control, AI-assisted engineering, and technical documentation workflows.',
     },
   ] as SkillCategory[],
 

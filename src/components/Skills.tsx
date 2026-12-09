@@ -3,7 +3,7 @@ import { ArrowUpRight, BarChart3, Brain, Braces, Cloud, Code2, Database, FileCod
 import type { LucideIcon } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 
-const icons = [Terminal, Code2, Database, Brain, Glasses, Wrench];
+const icons = [Terminal, Code2, Database, Brain, Glasses, Cloud, Wrench];
 
 function getSkillIcon(skill: string): LucideIcon {
   const value = skill.toLowerCase();
@@ -18,7 +18,7 @@ function getSkillIcon(skill: string): LucideIcon {
   if (value.includes('unity') || value.includes('arcore') || value.includes('spatial')) return Glasses;
   if (value.includes('android')) return Smartphone;
   if (value.includes('git') || value.includes('github')) return GitBranch;
-  if (value.includes('vercel') || value.includes('render') || value.includes('netlify')) return Cloud;
+  if (value.includes('aws') || value.includes('vercel') || value.includes('render') || value.includes('netlify')) return Cloud;
   if (value.includes('data')) return MessageCircle;
   return Wrench;
 }
