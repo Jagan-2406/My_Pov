@@ -2,7 +2,7 @@
 
 > *"Driven by curiosity. Focused on innovation. Committed to impact."*
 
-Personal portfolio of **Jagan V N**, a B.Tech Artificial Intelligence & Data Science student building practical full-stack web applications, regional NLP tools, and spatial-computing experiences.
+Personal portfolio of **Jagan V N**, a B.Tech Artificial Intelligence & Data Science student building practical full-stack web applications, computer vision systems, and spatial-computing experiences.
 
 ## Overview
 
@@ -11,8 +11,8 @@ Personal portfolio of **Jagan V N**, a B.Tech Artificial Intelligence & Data Sci
 ## Highlights
 
 - **Smart Appointment Scheduling System** — 1st Prize Winner at the IBM Naan Mudhalvan Hackathon 2026 (₹25,000 grant); role-based multi-service booking engine built with React, Node.js, Express, and MongoDB.
-- **Solla Marandha Kadhai** — AI-powered Tamil language learning platform combining Python Flask, Open-Tamil morphological parsing, Claude AI, and speech synthesis/recognition.
 - **Earthquake Awareness Using AR** — Mobile disaster preparedness simulation built with Unity3D, Google ARCore, and C#.
+- **Brain of Sensors (BoS)** — Offline-first AI surveillance & incident prioritization system using YOLOv11, OpenCV, Flask, SQLite, and Chart.js.
 - **Experience & Credentials** — Internships in Full-Stack Development and Business Analytics (IBM Cognos), alongside Microsoft Power BI and NPTEL certifications.
 
 ## Tech Stack

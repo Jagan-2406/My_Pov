@@ -103,7 +103,7 @@
 .section-heading h2 { margin: 14px 0 0; color: var(--text); font-size: clamp(2.5rem, 5vw, 5rem); font-weight: 400; letter-spacing: -.065em; line-height: .98; }
 .section-heading h2 em { color: var(--text-secondary); font-style: normal; }
 .section-heading > p { max-width: 330px; margin: 0 0 3px; color: var(--text-secondary); font: 11px/1.65 var(--font-mono); }
-.project-switcher { display: grid; grid-template-columns: repeat(4, 1fr); margin: 28px 0 16px; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.project-switcher { display: grid; grid-template-columns: repeat(3, 1fr); margin: 28px 0 16px; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
 .project-switcher button { min-height: 106px; padding: 18px 20px; border: 0; border-right: 1px solid var(--border); background: transparent; color: var(--text-secondary); text-align: left; cursor: pointer; transition: background .25s, color .25s; }
 .project-switcher button:last-child { border-right: 0; }
 .project-switcher button:hover, .project-switcher button.active { background: var(--surface); color: var(--text); }

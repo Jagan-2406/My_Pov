@@ -52,10 +52,10 @@ export const portfolioData = {
   profile: {
     name: 'Jagan V N',
     role: 'AI & Data Science Engineer',
-    subRole: 'Full-Stack Developer • NLP & Speech • Spatial Computing (AR)',
+    subRole: 'Full-Stack Developer • Computer Vision & AI • Spatial Computing (AR)',
     tagline: 'Driven by curiosity. Focused on innovation. Committed to impact.',
     statement:
-      'Technology has always fascinated me—not just how it works behind the screen, but how it can solve tangible problems in daily life. As a B.Tech Artificial Intelligence & Data Science student, I build reliable, human-centric systems spanning real-time web applications, regional NLP models, and immersive augmented reality experiences.',
+      'Technology has always fascinated me—not just how it works behind the screen, but how it can solve tangible problems in daily life. As a B.Tech Artificial Intelligence & Data Science student, I build reliable, human-centric systems spanning real-time web applications, computer vision pipelines, and immersive augmented reality experiences.',
     mindset:
       'I believe progress comes from consistency, discipline, and actively tackling engineering challenges. Every project is an exercise in building software that is practical, accessible, and engineered with precision.',
     status: 'AVAILABLE FOR INTERNSHIPS & COLLABORATIONS',
@@ -78,7 +78,7 @@ export const portfolioData = {
     metrics: [
       { label: 'Academic Standing', value: '8.2 CGPA' },
       { label: 'Hackathon Award', value: '1st Prize (₹25k)' },
-      { label: 'Core Projects', value: '4 Production Apps' },
+      { label: 'Core Projects', value: '3 Production Apps' },
       { label: 'Focus Domains', value: 'AI / Full-Stack / AR' },
     ],
   },
@@ -106,39 +106,8 @@ export const portfolioData = {
       liveUrl: 'https://appointment-scheduling-zeta.vercel.app',
     },
     {
-      id: 'tamil-nlp-platform',
-      number: '02',
-      title: 'Solla Marandha Kadhai – AI Tamil Learning Platform',
-      tagline: 'Preserving and teaching regional dialect nuance through contextual NLP & voice synthesis',
-      category: 'Natural Language Processing & Educational Tech',
-      problemSolved:
-        'Solves the scarcity of interactive conversational tools for regional Indic languages by pairing grammatical NLP parsing with dynamic dialogues.',
-      architecture: [
-        'Python Flask microservices handling NLP tokenization & syntax parsing',
-        'Open-Tamil library for morphological analysis',
-        'Claude AI API for conversational dialog generation and error corrections',
-        'gTTS and Web Speech API pipeline for bidirectional speech recognition & synthesis',
-      ],
-      keyOutcome:
-        'Successfully deployed an interactive platform generating real-life Tamil dialogues with grammatical validation and voice practice.',
-      award: 'Featured Indic Language AI Initiative',
-      technologies: [
-        'Python',
-        'Flask',
-        'Open-Tamil',
-        'Claude AI API',
-        'SQLite',
-        'Web Speech API',
-        'gTTS',
-        'JavaScript',
-        'Vercel',
-      ],
-      githubUrl: 'https://github.com/Jagan-2406/Solla_marandha_kadhai.git',
-      liveUrl: 'https://solla-marandha-kadhai.vercel.app',
-    },
-    {
       id: 'earthquake-ar',
-      number: '03',
+      number: '02',
       title: 'Earthquake Awareness Using Augmented Reality',
       tagline: 'Interactive spatial disaster preparedness simulation projecting structural stress onto physical environments',
       category: 'Augmented Reality & Spatial Computing',
@@ -159,7 +128,7 @@ export const portfolioData = {
     },
     {
       id: 'brain-of-sensors',
-      number: '04',
+      number: '03',
       title: 'Brain of Sensors (BoS)',
       tagline: 'AI-powered intelligent surveillance & incident prioritization system',
       category: 'Computer Vision & Real-Time Analytics',
@@ -221,9 +190,9 @@ export const portfolioData = {
       description: 'Scalable RESTful microservices, role-based security, and relational data modeling.',
     },
     {
-      category: 'AI, NLP & Analytics',
-      skills: ['Natural Language Processing', 'Machine Learning', 'scikit-learn', 'Open-Tamil', 'Claude AI API', 'gTTS', 'Data Analysis'],
-      description: 'Text parsing, conversational agents, regional language synthesis, and predictive models.',
+      category: 'AI, Computer Vision & Analytics',
+      skills: ['Computer Vision', 'YOLOv11', 'OpenCV', 'Machine Learning', 'scikit-learn', 'Natural Language Processing', 'Data Analysis'],
+      description: 'Real-time object detection, intelligent surveillance, predictive modeling, and data analytics.',
     },
     {
       category: 'Spatial Computing & AR',
@@ -308,7 +277,7 @@ export const portfolioData = {
     suggestedQuestions: [
       'Tell me about the ₹25k IBM Hackathon project',
       'What is the Earthquake AR app?',
-      'How does the Tamil NLP learning platform work?',
+      'Tell me about Brain of Sensors (BoS)',
       'What is Jagan’s academic background?',
       'How do I contact or hire Jagan?',
     ],
@@ -324,9 +293,9 @@ export const portfolioData = {
           'Jagan developed "Earthquake Awareness Using Augmented Reality" with Unity3D, Google ARCore, and C#. It simulates Richter-scale seismic vibrations and emergency evacuation hazards directly onto physical rooms via mobile Android devices.',
       },
       {
-        question: 'tamil',
+        question: 'sensors',
         answer:
-          '"Solla Marandha Kadhai" is an AI-powered Tamil language learning platform created by Jagan using Python Flask, Open-Tamil NLP library, the Claude AI API, and speech recognition/synthesis to teach grammatical Tamil dialogues.',
+          'Brain of Sensors (BoS) is an offline-first AI surveillance and incident prioritization system built with Python, YOLOv11, OpenCV, Flask, SQLite, and Chart.js. It detects objects in real time, classifies incidents by High/Medium/Low urgency, and generates 7-day PDF reports.',
       },
       {
         question: 'skills',

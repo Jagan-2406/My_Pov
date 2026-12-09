@@ -28,18 +28,18 @@ export function Hero() {
         </div>
         <aside className="hero-work-board" aria-label="Selected project signals">
           <div className="signal-board-head"><span>SELECTED PROJECT SIGNALS</span><span className="signal-live"><i /> BUILT &amp; DEPLOYED</span></div>
-          <div className="signal-board-main"><span className="signal-index">JAGAN V N / 2026</span><strong>Software with<br /><em>evidence</em><br />behind it.</strong><p>Three real builds spanning scheduling, Tamil learning, and AR safety training.</p></div>
+          <div className="signal-board-main"><span className="signal-index">JAGAN V N / 2026</span><strong>Software with<br /><em>evidence</em><br />behind it.</strong><p>Three real builds spanning scheduling, AR safety training, and AI surveillance.</p></div>
           <div className="signal-board-list">
             <div><span>01</span><b>APPOINTMENT SYSTEM</b><small>React, Node &amp; MongoDB — 1st Prize / ₹25,000.</small></div>
-            <div><span>02</span><b>TAMIL AI TUTOR</b><small>Open-Tamil, speech, and contextual dialogue practice.</small></div>
-            <div><span>03</span><b>EARTHQUAKE AR</b><small>Unity + ARCore simulation for public preparedness.</small></div>
+            <div><span>02</span><b>EARTHQUAKE AR</b><small>Unity + ARCore simulation for public preparedness.</small></div>
+            <div><span>03</span><b>BRAIN OF SENSORS</b><small>YOLOv11 + OpenCV real-time incident prioritization.</small></div>
           </div>
           <a href="#work" className="signal-board-link">EXPLORE THE BUILDS <ArrowUpRight size={14} /></a>
         </aside>
         <aside className="hero-signal-board" aria-label="Engineering focus areas">
           <div className="signal-board-head"><span>FIELD NOTES / 2026</span><span className="signal-live"><i /> LIVE</span></div>
-          <div className="signal-board-main"><span className="signal-index">JVN—01</span><strong>From<br /><em>language</em><br />to space.</strong><p>Three directions, one through-line: making complex systems feel more human.</p></div>
-          <div className="signal-board-list"><div><span>01</span><b>FULL-STACK</b><small>Reliable flows, secure APIs, clear states.</small></div><div><span>02</span><b>LANGUAGE AI</b><small>Tamil dialogue, speech, cultural nuance.</small></div><div><span>03</span><b>SPATIAL COMPUTING</b><small>AR simulations for public safety.</small></div></div>
+          <div className="signal-board-main"><span className="signal-index">JVN—01</span><strong>From<br /><em>vision</em><br />to space.</strong><p>Three directions, one through-line: making complex systems feel more human.</p></div>
+          <div className="signal-board-list"><div><span>01</span><b>FULL-STACK</b><small>Reliable flows, secure APIs, clear states.</small></div><div><span>02</span><b>COMPUTER VISION</b><small>YOLOv11 detection, urgency scoring, live telemetry.</small></div><div><span>03</span><b>SPATIAL COMPUTING</b><small>AR simulations for public safety.</small></div></div>
           <a href="#about" className="signal-board-link">SEE HOW I THINK <ArrowUpRight size={14} /></a>
         </aside>
       </div>

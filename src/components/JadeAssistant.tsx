@@ -57,12 +57,12 @@ export function JadeAssistant({ isOpen, onClose }: JadeAssistantProps) {
       } else if (q.includes('ar') || q.includes('earthquake') || q.includes('unity') || q.includes('disaster')) {
         reply =
           '"Earthquake Awareness Using AR" is a mobile spatial simulation Jagan built with Unity3D, Google ARCore, and C#. It detects real-world room planes and simulates Richter-scale structural stress and emergency hazards for practical public safety education.';
-      } else if (q.includes('tamil') || q.includes('nlp') || q.includes('solla') || q.includes('language')) {
+      } else if (q.includes('sensor') || q.includes('bos') || q.includes('surveillance') || q.includes('yolo') || q.includes('opencv')) {
         reply =
-          '"Solla Marandha Kadhai" is Jagan’s AI Tamil language platform. Built with Python, Flask, Open-Tamil, and the Claude AI API, it uses NLP pipelines and speech synthesis to generate contextual Tamil dialogues and grammatical corrections.';
+          '"Brain of Sensors (BoS)" is an offline-first AI surveillance system built with Python, YOLOv11, OpenCV, Flask, SQLite, and Chart.js. It detects objects in real time, classifies incidents by urgency, and exports 7-day PDF reports.';
       } else if (q.includes('skill') || q.includes('stack') || q.includes('tech') || q.includes('technologies')) {
         reply =
-          'Jagan’s toolkit spans: Languages (Python, Java, C#, JS, SQL), Full-Stack (React, Node, Express, Flask, MongoDB, Supabase, MySQL), AI/NLP (scikit-learn, Open-Tamil, Claude API), and Spatial (Unity3D, ARCore).';
+          'Jagan’s toolkit spans: Languages (Python, Java, C#, JS, SQL), Full-Stack (React, Node, Express, Flask, MongoDB, Supabase, MySQL), AI/CV (YOLOv11, OpenCV, scikit-learn), and Spatial (Unity3D, ARCore).';
       } else if (q.includes('cgpa') || q.includes('college') || q.includes('education') || q.includes('degree') || q.includes('btech')) {
         reply =
           'Jagan is pursuing a B.Tech in Artificial Intelligence & Data Science (2023–2027) at Chettinad College of Engineering and Technology (CCET) with an 8.2 CGPA.';
@@ -71,7 +71,7 @@ export function JadeAssistant({ isOpen, onClose }: JadeAssistantProps) {
           'You can email Jagan at vasujagan382@gmail.com, text via WhatsApp at +91 9345591948, or connect on LinkedIn (linkedin.com/in/jagan2406).';
       } else {
         reply =
-          `I am tuned to Jagan's engineering portfolio. I can detail his ₹25,000 IBM Hackathon win, the AR Earthquake project, Tamil NLP tool, or his technical toolkit!`;
+          `I am tuned to Jagan's engineering portfolio. I can detail his ₹25,000 IBM Hackathon win, the AR Earthquake project, Brain of Sensors (BoS), or his technical toolkit!`;
       }
 
       setMessages((prev) => [

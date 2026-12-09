@@ -57,7 +57,7 @@ export function About() {
                 <span>ACCESSIBILITY FIRST</span>
               </div>
               <p className="font-sans text-xs text-[var(--text-secondary)] leading-relaxed">
-                Whether deploying AR simulations on ordinary Android smartphones or designing Tamil NLP tools, software must meet users where they are.
+                Whether deploying AR simulations on ordinary Android smartphones or building real-time computer vision pipelines, software must meet users where they are.
               </p>
             </div>
 
